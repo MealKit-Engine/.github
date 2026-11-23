@@ -2,7 +2,7 @@
 
 A lightweight 3D multiplayer game engine that runs fast even on office PCs with Intel integrated graphics: a deterministic simulation with lockstep networking, a DX12/Vulkan renderer and a general-purpose editor, plus small tools for each role. Free, MIT.
 
-> **Beta (v0.x).** APIs and file formats may change until v1.0.
+> **Beta (v0.x).** APIs and file formats may change between versions.
 
 | Repository | What it is |
 |---|---|
