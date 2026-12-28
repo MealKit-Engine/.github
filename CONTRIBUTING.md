@@ -12,7 +12,9 @@ Thanks for helping. This file applies to every MealKit repository that has no `C
 
 - Keep a pull request to one change, with tests or a check that shows it works, and the repository's README or the manual (MealKit-Docs, English and Korean) updated when usage changes.
 - Code comments, log messages and file keys are English. Screen text is English source with the Korean translation next to it (each repository's README says where).
-- CI must pass.
+- Before every push, on Linux: `pwsh -NoProfile -File <MealKit>/tools/prepush.ps1 -Repo .` builds and tests this repository as CI does (in the engine without `-Repo`). Push finished work, not every step.
+- CI must pass. The macOS workflow runs apart and may wait long for a machine: a pull request doesn't wait for it.
+- A change across several repositories: see "A change across several repositories" in the engine's `CONTRIBUTING.md`.
 
 ## Developer Certificate of Origin
 
