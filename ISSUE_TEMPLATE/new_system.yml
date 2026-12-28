@@ -1,0 +1,82 @@
+name: New system
+description: For designers. A part your game needs that no module has, described so a developer can build it
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A **system** is a part you put on a kind of object in `assets/game.compose`: `health`, `cooldown`, `dialogue`. This form asks for a new one. No programming words are needed.
+        Look first: **Window > Modules** in the editor may already have it, and two rows of the flow table may be enough ([Composing a game from modules](https://github.com/MealKit-Engine/MealKit-Docs/blob/main/manual/composing_a_game.md)).
+  - type: textarea
+    id: play
+    attributes:
+      label: What happens in the game
+      description: Two or three sentences, as a player would tell it.
+      placeholder: Standing on a shrine for 5 seconds takes it for your team. A shrine someone else stands on too stops counting.
+    validations:
+      required: true
+  - type: input
+    id: attaches
+    attributes:
+      label: What it goes on
+      description: A kind of object (Pawn, Crate, a zone you place in the scene), or the match itself.
+      placeholder: A zone placed in the scene
+    validations:
+      required: true
+  - type: textarea
+    id: numbers
+    attributes:
+      label: Numbers you want to change
+      description: One per line, with the unit and a first value.
+      placeholder: |
+        time to take it: 5 s
+        points per second while held: 1
+    validations:
+      required: true
+  - type: textarea
+    id: events
+    attributes:
+      label: What it reports
+      description: Moments other parts, sounds or effects should react to, one per line.
+      placeholder: |
+        taken (which team)
+        lost
+  - type: textarea
+    id: actions
+    attributes:
+      label: What it can be told to do
+      description: Things another part may ask of it, one per line.
+      placeholder: |
+        reset
+        lock for some seconds
+  - type: textarea
+    id: rows
+    attributes:
+      label: How you would use it
+      description: One or two rows of the flow table you would like to write.
+      placeholder: |
+        when shrine.taken
+        run effects.apply
+        target Inside
+        amount 2
+      render: text
+  - type: textarea
+    id: shows
+    attributes:
+      label: What the player sees and hears
+      description: Bars, icons, sounds, or "nothing".
+  - type: textarea
+    id: done
+    attributes:
+      label: How to tell that it works
+      description: Things to try, with what should happen. The developer turns these into tests.
+      placeholder: |
+        One player stands on it for 5 s: taken is reported once.
+        A second player steps on after 3 s: it doesn't count on until one of them leaves.
+    validations:
+      required: true
+  - type: textarea
+    id: edge
+    attributes:
+      label: Special cases
+      description: What if two players do it at once, someone leaves the match, or the round ends in the middle?
