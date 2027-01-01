@@ -2,6 +2,8 @@
 
 Thanks for helping. This file applies to every MealKit repository that has no `CONTRIBUTING.md` of its own; the engine's rules (determinism, where OS and graphics APIs may be called, which checks to run) are in [MealKit/CONTRIBUTING.md](https://github.com/MealKit-Engine/MealKit/blob/main/CONTRIBUTING.md).
 
+The product's name is **MealKit Engine**: see "The product's name" in the engine's [CONTRIBUTING.md](https://github.com/MealKit-Engine/MealKit/blob/main/CONTRIBUTING.md).
+
 ## Before you start
 
 - Bugs: open an issue. For a game made with MealKit, attach the bug report zip the game saves with F9; its input recording lets anyone replay the bug.

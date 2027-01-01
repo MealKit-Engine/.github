@@ -1,4 +1,4 @@
-## MealKit
+## MealKit Engine
 
 A lightweight 3D multiplayer game engine that runs fast even on office PCs with Intel integrated graphics: a deterministic simulation with lockstep networking, a DX12/Vulkan renderer and a general-purpose editor, plus small tools for each role. Free, MIT.
 
@@ -17,7 +17,7 @@ A lightweight 3D multiplayer game engine that runs fast even on office PCs with 
 | [MkQA](https://github.com/MealKit-Engine/MkQA) | Bug reports, crash reports, replays and test runs of a game |
 | [MealKit-Contract](https://github.com/MealKit-Engine/MealKit-Contract) | The shared contract between the editor and the tools |
 | [MealKit-MCP](https://github.com/MealKit-Engine/MealKit-MCP) | MCP server that lets an AI agent read and run the editor |
-| [MealKit-Releases](https://github.com/MealKit-Engine/MealKit-Releases) | Download builds of the engine, Manager and tools (nothing released yet) |
+| [MealKit-Releases](https://github.com/MealKit-Engine/MealKit-Releases) | Download builds of the engine, Manager and tools |
 | [MealKit-Modules](https://github.com/MealKit-Engine/MealKit-Modules) | The list of source modules games can add |
 
 Contributions are welcome: see [CONTRIBUTING](https://github.com/MealKit-Engine/.github/blob/main/CONTRIBUTING.md).
